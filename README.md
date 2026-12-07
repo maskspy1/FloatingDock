@@ -53,3 +53,8 @@ Found a bug or have a feature request? Open an issue on the [Issues](https://git
 
 © 2026 **QuantumEdge**. All rights reserved.
 
+<img width="2880" height="1920" alt="Screenshot 2026-12-05 151913" src="https://github.com/user-attachments/assets/450c730d-3032-4d39-b628-f7bd3512c855" />
+<img width="2880" height="1920" alt="Screenshot 2026-12-05 151842" src="https://github.com/user-attachments/assets/d373bb72-e6ee-4748-b0d3-102e7310cd64" />
+<img width="2880" height="1920" alt="Screenshot 2026-12-05 151815" src="https://github.com/user-attachments/assets/4cd4cd19-d09e-4e27-9008-a49be489be2c" />
+
+
